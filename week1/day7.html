@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scle=1.0">
+<style>
+  .body{
+    background:#FFF8E7;
+    margin:0px;
+font-family: Georgia;
+    }
+.header{
+background: #3B2417;
+  color:#F4D98D;
+  padding:15px;
+  font-size: 34px;
+  font-weight: bold;
+  }
+  .nav-container {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 22px;
+  color: #F4D98B; /* Butter */
+  text-decoration: none;
+}
+
+/* Mobile par 3 lines icon */
+.menu-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menu-btn span {
+  display: block;
+  width: 24px;
+  height: 2.5px;
+  background-color: #F4D98B; /* Butter */
+  border-radius: 2px;
+}
+
+/* Mobile par links chhupe hue */
+.nav-links {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 24px;
+}
+
+.nav-links a {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #FFF8E7; /* Cream */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #F4D98B; /* Butter on hover */
+}
+  .div{
+border-radius: 15px;
+    color:#3B2417;
+    background:#F4D98D;
+    width: 106px;
+    padding: 5px;
+    margin:10px;
+    font-weight: bold;
+    }
+  .h1{
+margin:15px;
+    color:#5A3A22;
+    }
+.p{
+color:#5A3A22;
+    
+    font-family: sans-serif;
+    font-size: 17px;
+    }
+  .p1{
+color:#5A3A22;
+    margin:15px;
+    font-family: sans-serif;
+    font-size: 17px;
+    }
+  .button1{
+padding: 15px;
+    color:white;
+    font-size: 20px;
+    margin:15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    background:#5A3A22;
+    border-style: none;
+    border-radius:10px;
+    }
+  .button1:hover{
+transform: translateY(-4) scale(0.57);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5686274509803921);
+  border-color: #b4830f;
+  }
+  .button1:active {
+  background:#B9803F;
+  transform: translateY(0) scale(0.97);
+  box-shadow: none;
+}
+
+.button1:focus {
+  outline: 2px solid #a57710;
+  outline-offset: 2px;
+}
+  .button2{
+padding: 15px;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: sans-serif;
+    background: #F4D98D;
+    color:#3B2417;
+    border-style: none;
+    border-radius:10px;
+    }
+  .button2:hover{
+transform: translateY(-4) scale(0.57);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5686274509803921);
+  border-color: #e6cd81;
+  }
+  .button2:active {
+  background:#B9803F;
+  transform: translateY(0) scale(0.97);
+  box-shadow: none;
+}
+
+.button2:focus {
+  outline: 2px solid #cc9314;
+  outline-offset: 2px;
+}
+  .h1-2{
+color:#3B2417;
+    margin: 15px;
+    font-weight: 850;
+    
+    }
+  .project{
+border-radius:15px;
+    margin:15px;
+    border:2px solid #F4D98D ;
+padding-left: 15px;
+    padding-bottom: 8px;
+    }
+  .project:hover{
+transform: translateY(-4) scale(0.57);
+    box-shadow: 0 10px 20px rgba(185, 127, 35, 0.5686274509803921);
+  border-color: #B9803F;
+    
+  }
+  .prodiv{
+border-radius:15px;
+    background:#F4D98D;
+    color:#3B2417;
+    padding:8px;
+    width:52px;
+    font-weight: bold;
+    font-family: sans-serif;
+    }
+    .prodiv-2{
+border-radius:15px;
+    background:#F4D98D;
+    color:#3B2417;
+    padding:8px;
+    width:18px;
+    font-weight: bold;
+    font-family: sans-serif;
+    }
+  .prodiv-3{
+border-radius:15px;
+    background:#F4D98D;
+    color:#3B2417;
+    padding:8px;
+    width:20px;
+    font-weight: bold;
+    font-family: sans-serif;
+  }
+  .skilldiv1{
+border-radius:15px;
+    background:#F4D98D;
+    color:#3B2417;
+    padding:8px;
+    width:52px;
+    font-weight: bold;
+    font-family: sans-serif;
+    margin: 15px;
+    border:1px solid#B9803F;
+  }
+  .work-h2{
+color: white;
+    background: #5A3A22;
+    margin: 15px;
+    border-radius: 15px;
+    padding:5px 15px;
+    
+    }
+  .divbutton{
+border-radius:10px;
+    color:#5A3A22;
+    background:#F4D98D;
+    padding:10px;
+    font-weight:bold;
+    border-style:none;
+    font-size:18px;
+    margin:15px;
+    }
+  .divbutton:hover{
+transform: translateY(-2);
+    box-shadow: 0 10px 20px rgba(155, 91, 23, 0.5686274509803921);
+  border-color: #e1c983;
+    background:#ca9c68;
+  }
+  .divbutton:active {
+  background:#B9803F;
+  transform: translateY(0) scale(0.97);
+  box-shadow: none;
+}
+
+.divbutton:focus {
+  outline: 2px solid #af8f25;
+  outline-offset: 2px;
+}
+  .footer{
+background:#5A3A22;
+    color:#F4D98D;
+    
+    padding-top: 10px;
+    padding-bottom: 10px;
+    }
+  .avatar {
+    margin-left:95px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background-color: #E4D3AE; /* Sand */
+  border: 8px solid #F4D98B;  /* Butter ring */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: width 0.2s ease, height 0.2s ease, font-size 0.2s ease;
+}
+
+.avatar-letter {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 56px;
+  line-height: 1;
+  color: #3B2417; /* Espresso */
+  transition: font-size 0.2s ease;
+}
+
+/* Bari screen (768px+) par size change */
+
+
+    @media only screen and (min-width:768px){
+.flex2{
+display: flex;
+  flex-direction: row;
+  }
+      .menu-btn {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+  .avatar {
+    margin-right: 100px;
+    margin-top:40px;
+    width: 190px;
+    height: 190px;
+  }
+
+  .avatar-letter {
+    font-size: 76px;
+  }
+      .flex1{
+display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+        }
+      .p{
+padding-right: 10px;
+        }
+      .work-h2{
+display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+}
+      .header{
+background: #3B2417;
+  color:#F4D98D;
+  padding:15px;
+  font-size: 46px;
+  font-weight: bold;
+  }
+  .div{
+    font-size: 22px;
+border-radius: 15px;
+    color:#3B2417;
+    background:#F4D98D;
+    width: 150px;
+    padding: 5px;
+    margin:20px;
+    font-weight: bold;
+    }
+  .h1{
+margin:20px;
+    color:#5A3A22;
+    font-size: 38px;
+    }
+.p{
+color:#5A3A22;
+    
+    font-family: sans-serif;
+    font-size: 20px;
+    }
+  .p1{
+color:#5A3A22;
+    margin:20px;
+    font-family: sans-serif;
+    font-size: 20px;
+  }
+      .button1{
+padding: 15px;
+    color:white;
+    font-size: 24px;
+    margin:15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    background:#5A3A22;
+    border-style: none;
+    border-radius:10px;
+      }
+      .button2{
+padding: 15px;
+    font-weight: bold;
+    font-size: 24px;
+    font-family: sans-serif;
+    background: #F4D98D;
+    color:#3B2417;
+    border-style: none;
+    border-radius:10px;
+      }
+      .divbutton{
+border-radius:10px;
+    color:#5A3A22;
+    background:#F4D98D;
+    padding:10px;
+    font-weight:bold;
+    border-style:none;
+    font-size:24px;
+    margin:15px;
+      }
+      .h1-2{
+color:#3B2417;
+    margin: 15px;
+    font-weight: 850;
+    font-size:38px;
+      }
+      .skilldiv1{
+border-radius:15px;
+    background:#F4D98D;
+    color:#3B2417;
+    padding:8px;
+    width:52px;
+        font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    margin: 15px;
+    border:1px solid#B9803F;
+      }
+      }
+  </style>
+  </head>
+  <body class=body>
+<header class=header>
+Eman Nadeem
+  <nav class="nav-container">
+    <!-- Mobile par 3 lines icon -->
+    <button class="menu-btn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Bari screen par links -->
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  </header>
+    <main>
+      <div class=flex1>
+        <div>
+    <div class=div>
+CS STUDENT
+      </div>
+        <h1 class=h1>Hi! I'm Eman</h1>
+        <p class=p1>Backend Developer in the making. <br>
+          Python ,Django and the web. </p>
+      <button class=button1>
+View Projects
+        </button>
+      <button class=button2>
+GitHub
+</button>
+        </div>
+      
+      <div class="avatar" aria-label="Eman">
+  <span class="avatar-letter">E</span>
+</div>
+</div>
+      <div>
+        <div>
+      <h1 class="h1-2">Projects</h1>
+          </div>
+        <div class=flex2>
+      <div class=project>
+<h2 style="color:#3B2417;">
+Sentiment Analyzer
+  </h2>
+        <p class=p>
+NLP tool for roman urdu comments
+          </p>
+        <div class=prodiv>
+Python
+          </div>
+        </div>
+
+<div class=project>
+<h2 style="color:#3B2417;">
+RAG PDF Q/A 
+  </h2>
+        <p class=p>
+Do question with Gemeni from PDF
+          </p>
+        <div class=prodiv-2>
+AI
+          </div>
+        </div><div>
+<div class=project>
+<h2 style="color:#3B2417;">
+CV Analyzer
+  </h2>
+        <p class=p>
+Analyze CV missing score and skills
+          </p>
+        <div class=prodiv-3>
+C#
+          </div>
+          </div>
+          </div>
+        </div>
+<h1 class=h1-2>Skills</h1>
+      
+<tag class=skilldiv1>
+  Python
+  </tag>
+   <tag class=skilldiv1>HTML</tag>
+<tag class=skilldiv1>CSS</tag>
+        <tag class=skilldiv1>Git</tag>
+        <br>
+        <br>
+      <br>
+        <tag class=skilldiv1>C#</tag>
+        <tag class=skilldiv1>Django</tag><br><br>
+        <div class=work-h2>
+      <div>
+      
+<h2 style="font-weight: bold;">
+  Let's work together</h2>
+      </div>
+        <div>
+          <button class=divbutton>
+Say Hello!
+          </button>
+        </div>
+        </div>
+  
+    </main>
+    
+    <footer class=footer>
+      <h3 style="text-align: center;">
+Eman Nadeem 2026</h3>
+    </footer>
+    </body>
+  </html>

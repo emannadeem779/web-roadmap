@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.body{
+  margin:0px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background:aliceblue;
+  }
+  .header{
+background:hwb(185 13% 38%);
+    font-size: 30px;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    }
+  .h2{
+padding-left:10px;
+    }
+  h4{
+padding-left:10px;
+    }
+  p{
+    font-size: 18px;
+padding-left: 10px;
+    color:hwb(185 13% 38%);
+    }
+  div{
+margin: 10px;
+    border-radius: 10px;
+    border: 1.5px solid hwb(185 33% 35%) ;
+    }
+  div:hover{
+transform: translateY(-4) scale(0.57);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5686274509803921);
+  border-color: #93c5fd;
+    }
+  label{
+font-weight: bold;
+    margin:10px;
+    }
+  input{
+padding:15px;
+    border:1px solid gray;
+    border-radius: 10px;
+    background:hwb(0 88% 11%);
+    margin:10px;
+    width:310px;
+    }
+  input:focus{
+outline:1px solid#4a9dd3;
+    }
+  input:active{
+outline: red;
+    }
+  .inputmsg{
+padding:15px;
+    margin: 10px;
+    height: 30px;
+    
+    }
+  button{
+    padding:15px;
+    font-size: 18px;
+    font-weight: bold;
+    margin:10px;
+    border-radius: 10px;
+    width:339px;
+    border-style: none;
+    color:white;
+    background:hwb(185 13% 38%);
+    
+  }
+  button:hover{
+  background: hwb(185 11% 49%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.47058823529411764);}
+  button:active {
+  background:hwb(185 11% 49%);
+  transform: translateY(0) scale(0.97);
+  box-shadow: none;
+}
+
+button:focus {
+  outline: 2px solid #7fb2e1;
+  outline-offset: 2px;
+}
+  a{
+color:hwb(185 13% 38%);
+    margin-left:130px;
+    }
+  a:hover{
+text-decoration: underline;
+    color:hwb(223 13% 48%);
+    }
+  footer{
+    background:gray;
+    color:white;
+    font-size: 16px;
+    font-weight: bold;
+  text-align: center;
+    padding: 20px;
+    
+  }
+  .error-msg {
+  display: none;
+  color: #dc2626;
+  font-size: 13px;
+    margin:10px;
+}
+
+.email-input:not(:placeholder-shown):invalid {
+  border-color: #dc2626;
+}
+
+.email-input:not(:placeholder-shown):invalid + .error-msg {
+  display: block;
+}
+
+  </style>
+  </head>
+  <body class=body>
+<header class=header>
+Contact us
+  </header>
+    <main>
+      
+<h2 class=h2>Our Services</h2>
+      
+      <div>
+<h4>Web Design</h4>
+        <p>Clean & Responsive Design</p> 
+        </div>
+
+      <div>
+<h4>Backend</h4>
+      <p>APIs & Database</p>
+        </div>
+      
+      <div>
+<h4>Support</h4>
+      <p>Help everytime</p>
+        </div>
+
+<h2 class=h2>Contact Form</h2>      
+
+    
+      <label for="name"> Name</label>
+      <br>
+    <input type="name" id="name" name="name" placeholder="your name">
+      <label for="email"> Email address</label>
+    <input type="email" id="email" name="email" placeholder="name@example.com" required class="email-input">
+      <span class="error-msg">Please enter a valid email address (e.g. name@example.com).</span>
+      <label for="email"> Message </label> 
+    <input class=inputmsg type="meassage" id="message" name="meassage" placeholder="enter your message....">
+      <button>
+Send Message
+        </button>
+      <br>
+      
+      <a>Privacy Policy</a>
+      <br><br>
+      </main>
+    <br>
+    <footer>
+Contact 2026
+      </footer>
+    </body>
+  </html>

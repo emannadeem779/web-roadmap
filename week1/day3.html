@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Internal CSS (Head section ke andar <style> tag) -->
+    <style>
+        /* Page ka default margin aur padding khatam karne ke liye */
+        * {
+            margin: 0;
+            padding: 1;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Blue Header Bar */
+        .navbar {
+            background-color: #1055a4; /* Royal blue color */
+            color: white;
+            display: flex;
+            justify-content: space-between; /* MyApp left par aur links right par */
+            align-items: center;            /* Vertically center */
+            padding: 20px 35px;             /* Upar-neechay aur side spacing */
+        }
+      .footer{
+        font-weight:bold;
+        padding: 20px;
+        text-align: center;
+        background-color:hwb(0 85% 15%);
+        color:hwb(0 36% 64%) ;
+      }
+
+        /* MyApp Logo/Heading */
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        /* Navigation Links (Home, Projects) */
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px; /* Home aur Projects ke darmiyan fasla */
+          
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 400;
+            }
+      
+      .container {
+        display:flex;
+        margin: 5px;
+        flex-direction: row;
+        gap:5px;
+        justify-content: center;
+      align-items: center;
+        flex-basis:200px;
+        padding: 1px;
+      }
+      
+      .container div{
+        
+        flex: 1;
+        background: hwb(199 87% 2%);
+        font-size: 1rem;
+        border:1px;
+        border-radius: 15px;
+        padding:1px 10px;
+        
+        font-size: 24px;
+        color:hwb(214 9% 18%);
+        font-weight: bold;
+        text-align: center;
+      }
+      .container div div{
+        font-size: 16px;
+        color:hwb(0 29% 71%)
+        
+      }
+      .heading1 {
+      display:flex;
+        padding-top: 5px;
+        flex-direction: column;
+      }
+      .p{
+        
+        font-size:18px;
+        color:hwb(0 42% 56%);
+      
+      }
+    .heading1  h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+      padding-top: 5px;
+      }
+      .div{
+  display: flex;
+  flex-direction: row;     /* Avatar left, text right */
+  align-items: center;     /* Vertically center */
+  gap: 12px;               /* Avatar aur text ke darmiyan 12px gap */
+  margin: 5px;
+  padding: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+
+      }
+      
+        .avatar {
+      width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: bold;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;     /* "E" vertical center */
+  justify-content: center;  /* Circle ko card ke left side par push karne ke liye */
+}
+
+      
+      .tag{
+        color:hwb(214 9% 18%);
+        font-weight: bold;
+        
+        background-color:hwb(199 87% 3%);
+        border-radius:20px;
+        padding: 4px 10px;
+      }
+      .tagdiv{
+        gap:8px;
+        margin: 5px;
+        padding-left : 2px;
+        padding-top: 10px;
+      }
+       .heading1 p {
+  margin: 2px 0 0 0;
+  font-size: 14px;
+  color: #475569;
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">MyApp</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+  <br>
+<main>
+<div class="container">
+  <div >3 <br> <div>Projects </div></div>
+  <div>12 <br><div> Commits</div> </div>
+  <div> 5<br> <div>Skills </div></div>
+  </div>
+  <br>
+  <div class="div">
+  <div class="avatar">E</div>
+    <div class="heading1">
+        <h1 ">Eman Nadeem</h1>
+        <p>CS Student,NUML</p>
+        <br>
+      </div>
+  </div>
+  <br>
+  <div class="tagdiv">
+  <tag class="tag">Python</tag>
+        <tag class="tag">HTML</tag>
+        
+  <tag class="tag">CSS</tag>
+        <tag class="tag">JavaScript</tag>
+        <br>
+  <br>
+  <tag class="tag">Git</tag>
+        
+  <tag class="tag">Django</tag>
+        <div>
+          <br>
+          
+          <button style="border:1px solid hwb(213 31% 16%) ; border-radius:10px; background-color:hwb(213 31% 16%); color:white;font-weight:bold;font-size:24px;padding:12px 50px;">
+Save
+            </button>
+          <button style=" border-radius:10px; background-color:white; color:hwb(213 31% 16%);font-weight:bold;font-size:24px;padding:12px 45px; border:1px solid blue; margin:10px;">
+Cancel
+          </button>
+            
+  </main>
+          <footer class="footer">
+      Day3 Practice <br>
+            <p style ="font-size: 16px;color:gray;">Flexbox</p>
+          </footer>
+</body>
+</html>

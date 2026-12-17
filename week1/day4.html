@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.body{
+  font-family: serif;
+  margin:0px;
+  box-sizing: border-box;
+}
+  .header{
+    margin: 0px;
+    background:#1e40af;
+    font-weight: 20px;
+    color: white;
+    padding: 5px;
+  
+  }
+  
+  .gallery{
+    margin:10px 10px;
+  }
+  .container{
+    background:white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+   padding:10px
+  }
+  .container div{
+    height:85px;
+    background:#dbeafe;
+    padding: 0px 7px;
+    border-radius: 12px;
+    text-align: left;
+  }
+  .container div h3{
+    
+    font-weight: 1000;
+    color:#1e40af;
+  }
+  
+  .item1 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  }
+  .cl_container{
+    background:white;
+    padding:10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+  }
+  .cl_container div{
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 24px;
+    color:hwb(0 19% 80%);
+    padding:30px;
+  }
+  .main_div{
+    background:#e2e8f0;
+    border: 1px solid #afafaf;
+    border-radius:15px; 
+    margin:10px;
+    text-align: center;
+    font-size:18px; 
+    color:hwb(0 30% 70%); 
+    padding:10px 10px;
+  }
+  </style>
+</head>
+  <body class="body">
+<header class="header">
+  <h2>
+My Dashboard
+    </h2>
+  </header>
+    
+    <main>
+<h3 class="gallery">
+Stats
+</h3>
+      <div class="container">
+<div>
+<h3>3 </h3>
+  <p>Projects</p>
+  </div>
+  <div>
+<h3>12</h3>
+    <p>Commits</p>
+    </div>
+        <div>
+<h3>5</h3>
+    <p>Skills</p>
+          </div>
+        <div>
+<h3>8</h3>
+    <p>Days</p>
+          </div>
+        <div class="item1" style="background:#1e40af;">
+<h3 style="color:white;">
+Featured: Sentiment Analyzer
+        </h3>
+          </div>
+        </div>
+      <h3 class="gallery">
+Gallery
+        </h3>
+      <div class="cl_container">
+<div style="background:#93c5fd;text-align: center;"">
+1
+  </div>
+        <div style="background:#a5b4fc;text-align: center;"">
+2
+        </div>
+        <div style="background:#c4b5fd;text-align: center;"">
+3
+        </div>
+        <div style="background:#f9a8d4;text-align: center;"">
+4
+        </div>
+        <div style="background:#fca5c5; text-align: center;"">
+5
+        </div>
+        <div style="background:#fcd34d; text-align: center;">
+6
+        </div>
+        </div>
+      <h3 class="gallery">
+Page Layout
+      </h3>
+      </main>
+    <header class="header" style="text-align: center; margin:10px;border-radius:10px;">
+      <h2>
+Header
+        </h2>
+      </header>
+    <div style=" margin-right: 10px;display: grid;grid-template-columns: 30% 70%;gap:5px;height:100px;">
+<div class="main_div">
+<p>Slide Bar</p>
+  </div>
+      <div class="main_div" style="padding-top: 25px;">
+        Main Content
+        </div>
+      </div>
+    <br>
+    <footer>
+<h3 style="background:hwb(0 53% 47%); padding:10px;text-align:center;font-size:20px;margin:10px;border-radius:10px;">
+Footer
+  </h3>
+      </footer>
+    </body>
+</html>

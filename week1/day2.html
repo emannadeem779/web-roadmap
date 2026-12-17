@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .header {
+    
+        background: #1e40af;
+        font-size: 20px;
+        margin: 0;
+        font-weight: bold;
+        color: white;
+        padding:10px;/* Upar-neeche 15px, left-right 30px fasla */
+      }
+
+      /* Parent <nav> par flex lagaya taake h4 left aur ul right par jaye */
+      nav {
+        display: flex;
+        justify-content: space-between; /* Left aur Right side par bhejne ke liye */
+        align-items: center;            /* Dono ko ek seedh mein rakhne ke liye */
+      }
+
+      .nav {
+        list-style-type: none; /* Bullets khatam karne ke liye */
+        margin: 0;
+        padding: 0;
+        color: white;
+        font-size: 16px;
+        display: flex;         /* Home aur Project ko aik line mein rakhne ke liye */
+        gap: 20px;             /* Home aur Project ke darmiyan fasla */
+      }
+
+      .heading4 {
+
+        padding-left: 2px;
+        font-size: 1.75rem;
+        font-weight: bold;
+        
+        margin: 0px;    
+        /* Extra default margin khatam karne ke liye */
+      }
+      .heading1 {
+         color:hwb(0 25% 72%);
+      
+        font-size: 1.75rem;
+        font-weight: bold;
+      
+        margin: 0px;    
+        /* Extra default margin khatam karne ke liye */
+      }
+      .p{
+        
+        font-size:18px;
+        color:hwb(0 42% 56%);
+      
+      }
+      .button{
+        padding: 10px;
+        border-radius: 9px;
+        color:white;
+        background-color:hwb(227 34% 11%);
+        font-weight: bold;
+        font-size: 18px;
+        border-block-color: hwb(225 6% 11%);
+        border:none;
+      }
+      .div{
+  margin:auto;
+        border:1px solid ;
+        border-color:gray;
+        border-radius:15px;
+        padding: 10px;
+
+      }
+      .p2
+      {
+      
+      font-size:1.1rem;
+        color:hwb(0 31% 65%);
+        font-family:Times New Roman;}
+      .tag{
+        color:hwb(224 2% 8%);
+        font-weight: bold;
+        font-family: serif;
+        background-color:hwb(208 65% 5%);
+        border-radius:20px;
+        padding: 4px 10px;
+      }
+      .footer{
+        padding: 20px;
+        text-align: center;
+        background-color:hwb(0 85% 15%);
+        color:hwb(0 36% 64%) ;
+      }
+      .body{
+        font-family: 'Times New Roman', Times, serif;
+      }
+    </style>
+  </head>
+
+  <body class="body">
+    <header class="header">
+      <nav>
+        <h4 class="heading4">Eman's Page</h4>
+
+        <ul class="nav">
+          <li><a>Home</a></li>
+          <li><a>Project</a></li>
+        </ul>
+      </nav>
+    </header>
+<br>
+    <main class="main">
+      <h1 class="heading1">Hello! I'm Eman</h1>
+      <p class="p">CS Student learning Full Stack Development</p>
+      
+      <button class="button">
+        View  Projects
+        </button>
+      <br>
+      <br>
+      <div class="div">
+        <h2 class="heading1">Sentiment Analyzer</h2>
+        <p class="p2">Detect positive and negative</p>
+        <tag class="tag">Python</tag>
+        <br>
+        <br>
+        </div>
+    </main>
+    <br>
+    
+    <footer class="footer">
+      Day2 Practice Page
+      </footer>
+    
+  </body>
+</html>
